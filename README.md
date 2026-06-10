@@ -8,7 +8,7 @@ Type `safe` in Alfred, and the workflow checks the clipboard URL against whichev
 
 Import the packaged workflow:
 
-[`Safe URL.alfredworkflow`](Safe%20URL.alfredworkflow)
+[`Safe.URL.Opener.alfredworkflow`](https://github.com/LaurentPerche/safe-url-opener-alfred-workflow/releases/latest/download/Safe.URL.Opener.alfredworkflow)
 
 Editable workflow source lives in [`safe-url-workflow/`](safe-url-workflow/).
 
@@ -61,4 +61,3 @@ This workflow is a safety gate, not a guarantee. Reputation services can miss ne
 For privacy, the VirusTotal integration reads the latest URL report instead of submitting unknown URLs for analysis.
 
 This workflow only protects URLs opened through Alfred with the `safe` keyword. It does not globally intercept links opened from browsers, email, chat apps, or other macOS apps.
-
