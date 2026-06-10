@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.laurent.safe-url</string>
+	<key>category</key>
+	<string>Internet</string>
+	<key>connections</key>
+	<dict>
+		<key>9D1AFD11-94E4-4C8D-8E4B-24B14A7C0C47</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>BAB3B885-E110-42F1-9A06-39531FF1D7B8</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Laurent Perche</string>
+	<key>description</key>
+	<string>Check the clipboard URL against threat-intelligence providers before opening it.</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Safe URL</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>0</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>safe</string>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>runningsubtext</key>
+				<string>Checking clipboard URL...</string>
+				<key>script</key>
+				<string>./scripts/safe_url.py</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>Check the URL in the clipboard before opening it.</string>
+				<key>title</key>
+				<string>Safe URL</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>9D1AFD11-94E4-4C8D-8E4B-24B14A7C0C47</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>spaces</key>
+				<string>+</string>
+				<key>url</key>
+				<string>{query}</string>
+				<key>utf8</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>BAB3B885-E110-42F1-9A06-39531FF1D7B8</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>Copy a URL, type safe in Alfred, and press Enter only when the workflow reports the URL is safe. Configure provider API keys as workflow variables.</string>
+	<key>uidata</key>
+	<dict>
+		<key>9D1AFD11-94E4-4C8D-8E4B-24B14A7C0C47</key>
+		<dict>
+			<key>xpos</key>
+			<integer>120</integer>
+			<key>ypos</key>
+			<integer>120</integer>
+		</dict>
+		<key>BAB3B885-E110-42F1-9A06-39531FF1D7B8</key>
+		<dict>
+			<key>xpos</key>
+			<integer>420</integer>
+			<key>ypos</key>
+			<integer>120</integer>
+		</dict>
+	</dict>
+	<key>variables</key>
+	<dict>
+		<key>GOOGLE_SAFE_BROWSING_API_KEY</key>
+		<string></string>
+		<key>SAFE_URL_BLOCK_THRESHOLD</key>
+		<string>50</string>
+		<key>SAFE_URL_TIMEOUT_SECONDS</key>
+		<string>8</string>
+		<key>URLHAUS_AUTH_KEY</key>
+		<string></string>
+		<key>VIRUSTOTAL_API_KEY</key>
+		<string></string>
+	</dict>
+	<key>version</key>
+	<string>1.0.0</string>
+	<key>webaddress</key>
+	<string></string>
+</dict>
+</plist>
